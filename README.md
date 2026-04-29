@@ -1,87 +1,57 @@
-<p align="center">
-  <a href="" rel="noopener">
- <img height=100px src="./assets/logocc.png" alt="Medicyl-logo"></a>
-</p>
-<h1 align="center">Medicyl</h1>
+﻿# Medicyl
 
-<div align="center">
-  
-[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](https://opensource.org/licenses/MIT)
+Medicyl explores patient, doctor, and record-access workflows with a healthcare data lens and Solidity contracts for access-rights concepts.
 
-<h4>Medicyl is a blockchain-based <strong>Decentralized Health Record Management System</strong>. The system focuses on storing the patients' electronic health records efficiently and securely, thus providing the people better access and control of their records, and enabling easy and secure sharing of the records with doctors, hospitals, or insurance companies.</h4>
+## Repository Status
 
-</div>
+- Current role: Patient record and access-control prototype with healthcare workflows and smart contract concepts
+- Documentation status: refreshed for public review
+- Primary audience: engineers, product reviewers, and collaborators evaluating the project context
 
------------------------------------------
-### Inspiration
+## What This Project Does
 
-* An Electronic Health Record (EHR) is a digital version of a patient's medical and treatment histories. There is no authentic report on the number of  patients whose EHRs have been stored so far and an acute lack of security and privacy. Hence, a modern implementation of EHR is required  in India.
+- Doctor and patient oriented application flows
+- Solidity contracts for user accounts and EHR rights concepts
+- Assets and application source structure under medicyl/
+- Historical prototype for record access and consent thinking
 
-* The idea that any person in India can go to any health service provider or pharmacy and have access to his or her health records in an electronic format is essential and can be life-saving in certain situations.
+## Technology Stack
 
-------------------------------------------
-### Features
+- Node/web application structure
+- Solidity contracts
+- Frontend assets and application folders
+- npm lockfile indicating JavaScript dependency management
 
-A mapping of the challenges faced by the traditional system and the features implemented in Medicyl to solve these challenges can be seen in the image below. 
+## Repository Map
 
-<p align="center">
-  <a href="" rel="noopener">
- <img height=350px src="./assets/features.png" alt="Features"></a>
-</p>
+- contract/ contains healthcare access contracts
+- medicyl/ contains the application surface
+- assets/ contains supporting visual assets
+- README.md captures original context
 
-------------------------------------------
-### Demo
+## Getting Started
 
-* View a detailed demonstration of Medicyl [here](https://youtu.be/kDrJEgj7FdY).
+- Install the JavaScript runtime required by the app subdirectory
+- Install dependencies where package metadata is available
+- Use local placeholder configuration for app and contract settings
+- Run only against local development data
+- Review healthcare privacy assumptions before any external demo
 
-* [Flow Diagrams](./assets/flows.pdf) with screenshots and features:
-  
-  <h2 align="center">Patient</h2>
-  <p align="center">
-    <a href="" rel="noopener">
-   <img height=400px src="./assets/patient.png" alt="Patient-Flow-Diagram"></a>
-  </p>
-  <br>
-  <h2 align="center">Doctor</h2>
-  <p align="center">
-    <a href="" rel="noopener">
-   <img height=400px src="./assets/doctor.png" alt="Doctor-Flow-Diagram"></a>
-  </p>
+## Documentation
 
-------------------------------------------
-### Installation
+- docs/overview.md - product context, users, scope, and outcomes
+- docs/architecture.md - components, data flow, and sequence diagrams
+- docs/product.md - user journeys, requirements, constraints, and roadmap ideas
+- docs/operations.md - setup, validation, maintenance, and known risks
 
-* Step I: Clone the Repository
-```sh
-      $ git clone https://github.com/priyamshah112/Medicyl.git      
-```
-* Step II: Install the required packages
-```sh
-      # On the terminal move into Medicyl/medicyl directory
-      $ cd Medicyl/medicyl
-      $ npm install
-```
-* Step III: Run the application
-```sh
-      $ node app.js
-```
+## Known Limitations
 
-------------------------------------------
-### Authors
+- Not suitable for real patient data without privacy, compliance, and security review
+- Smart contract access models do not replace healthcare policy and consent design
+- Modern deployment would need audited authentication, authorization, and data retention controls
 
-Mihir Gandhi - [mihir-m-gandhi](https://github.com/mihir-m-gandhi)
+## Notes For Future Maintainers
 
-Priyam Shah- [priyamshah112](https://github.com/priyamshah112)
-
-Mihir Shah - [mihir-ms](https://github.com/mihir-ms)
-
-Alisasgar Haji - [Aliasgarhaji110](https://github.com/Aliasgarhaji110)
-
-Kruti Shah - [kruti0201](https://github.com/kruti0201)
-
-Vishal Kothari - [vishaljkk](https://github.com/vishaljkk)
+This repository documents the original project intent and the implementation shape visible in the codebase. Before production use, review dependencies, environment configuration, data handling, and deployment assumptions against current standards.
 
 
-------------------------------------------
-### License
-This project is licensed under the MIT - see the [LICENSE](./LICENSE) file for details.
